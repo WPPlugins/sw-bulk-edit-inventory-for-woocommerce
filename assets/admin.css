@@ -1,0 +1,18 @@
+#sw-bei-app{max-width:1200px}
+#sw-bei-app .toolbar{display:flex;gap:12px;align-items:center;margin:12px 0}
+#sw-bei-app .toolbar.bottom{justify-content:flex-end}
+#sw-bei-app .toolbar input[type="search"]{min-width:280px}
+.sw-bei-grid{display:grid;gap:4px}
+.sw-bei-grid.no-stock{grid-template-columns: 2fr 1.2fr 1fr 0.8fr;}
+.sw-bei-grid.has-stock{grid-template-columns: 2fr 1.2fr 1fr 0.8fr 0.7fr 0.8fr;}
+.sw-bei-row{display:contents}
+.sw-bei-head > div{font-weight:600;background:#f6f7f7;border:1px solid #dcdcde;padding:8px}
+.sw-bei-row[data-id] > div{background:#fff;border:1px solid #dcdcde;padding:6px 8px;vertical-align:middle}
+.sw-inp{width:100%}
+.sw-bei-foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.sw-bei-pager button{margin-left:6px}
+.row-links{font-size:12px;margin-top:4px}
+.is-variation > div{background:#fbfbfc}
+.indent{padding-left:18px; position:relative}
+.indent:before{content:''; position:absolute; left:6px; top:12px; width:8px; height:8px; border-radius:50%; background:#c7ccd1}
+.attrs{color:#666; font-size:12px}
